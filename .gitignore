@@ -1,0 +1,5 @@
+*.pdf
+pages/
+extracted_text.txt
+*.py
+.DS_Store
